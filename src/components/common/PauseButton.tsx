@@ -3,11 +3,10 @@ type PauseButtonProps = {
   isPlaying: boolean;
   label: string;
   onClick: () => void;
-  className: string;
+  className?: string;
 };
 
 // 크기 sm: 12px, md: 20px, lg: 28px
-
 const sizeClass = {
   sm: "size-3",
   md: "size-5",
