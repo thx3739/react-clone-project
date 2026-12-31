@@ -10,3 +10,7 @@
 ### 메인 페이지 진행중
 
 ![alt text](image.png)
+
+### 여행기사 페이지 구현중
+
+![alt text](image-1.png)
