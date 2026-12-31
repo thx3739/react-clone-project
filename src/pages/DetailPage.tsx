@@ -4,6 +4,8 @@ import NotFoundPage from "./NotFoundPage";
 import ArticleHeader from "../components/detail/ArticleHeader";
 import ArticleStats from "../components/detail/ArticleStats";
 import ArticleSection from "../components/detail/ArticleSection";
+import CommentForm from "../components/detail/CommentForm";
+import EmptyMessage from "../components/common/EmptyMessage";
 
 function DetailPage() {
   const { id } = useParams();
@@ -39,6 +41,16 @@ function DetailPage() {
           />
         ))}
       </article>
+
+      <section className="mx-auto w-235 pt-15 text-detail-text">
+        <h3 className="pb-5 text-headline-sm leading-none">
+          댓글 <span className="font-normal">(0건)</span>
+        </h3>
+        <CommentForm />
+        <div className="mt-10 border-t border-detail-line pt-20.5 pb-12.5">
+          <EmptyMessage message="등록된 댓글이 없습니다." />
+        </div>
+      </section>
     </main>
   );
 }
